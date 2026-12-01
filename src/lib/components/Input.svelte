@@ -70,11 +70,11 @@
 </script>
 
 <div class={classes}>
-    <label class={classesForLabel} for={inputName}
-        >{labelName}{#if required}
+    <label class={classesForLabel} for={inputName}>
+        {labelName}{#if required}
             *
-        {/if}</label
-    >
+        {/if}
+    </label>
     <div
         class="svelvunity-input--wrapper-position {labelName
             ? 'svelvunity-input--wrapper-padding'

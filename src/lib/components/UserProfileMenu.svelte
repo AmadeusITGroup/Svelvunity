@@ -68,7 +68,8 @@
                     onclick={() => {
                         isDropdownOpen = false;
                     }}
-                    >{option.label}
+                >
+                    {option.label}
                 </a>
             {/each}
             <hr class="divider" />

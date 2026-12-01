@@ -40,11 +40,11 @@
 
 <div role="radiogroup" data-cy-id={testId} class="radiogroup {classesForRadioGroup}">
     {#if labelText}
-        <label for={inputName} class="label {classesForLabel}"
-            >{labelText}{#if isRequired}
+        <label for={inputName} class="label {classesForLabel}">
+            {labelText}{#if isRequired}
                 *
-            {/if}</label
-        >
+            {/if}
+        </label>
     {/if}
 
     {#each options as option, index (option.name)}
