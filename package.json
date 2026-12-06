@@ -65,7 +65,7 @@
 		"@sveltejs/package": "^3.0.3",
 		"@sveltejs/vite-plugin-svelte": "^7.0.0",
 		"@tailwindcss/vite": "^4.3.4",
-		"@testing-library/jest-dom": "^7.0.1",
+		"@testing-library/jest-dom": "^8.0.0",
 		"@testing-library/svelte": "^5.2.8",
 		"@testing-library/user-event": "14.6.13",
 		"@typescript-eslint/eslint-plugin": "^8.73.0",
